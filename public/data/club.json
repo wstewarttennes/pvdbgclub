@@ -1,22 +1,8 @@
 {
-  "generatedAt": "2026-10-22T02:26:18.212Z",
-  "tournamentCount": 2,
-  "memberCount": 28,
+  "generatedAt": "2026-11-19T02:10:42.080Z",
+  "tournamentCount": 3,
+  "memberCount": 39,
   "standings": [
-    {
-      "name": "Arra",
-      "played": 1,
-      "wins": 4,
-      "losses": 0,
-      "titles": 1,
-      "finals": 1,
-      "semis": 1,
-      "elo": 1548,
-      "lastSeen": "2026-10-22T02:17:13.310Z",
-      "matches": 4,
-      "winPct": 1,
-      "rank": 1
-    },
     {
       "name": "Lisa St. Pierre",
       "played": 1,
@@ -29,7 +15,35 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 4,
       "winPct": 1,
+      "rank": 1
+    },
+    {
+      "name": "Jen",
+      "played": 2,
+      "wins": 4,
+      "losses": 1,
+      "titles": 1,
+      "finals": 1,
+      "semis": 1,
+      "elo": 1537,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 5,
+      "winPct": 0.8,
       "rank": 2
+    },
+    {
+      "name": "Arra",
+      "played": 2,
+      "wins": 4,
+      "losses": 1,
+      "titles": 1,
+      "finals": 1,
+      "semis": 1,
+      "elo": 1534,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 5,
+      "winPct": 0.8,
+      "rank": 3
     },
     {
       "name": "will",
@@ -43,7 +57,35 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 6,
       "winPct": 0.6666666666666666,
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "name": "weston",
+      "played": 2,
+      "wins": 3,
+      "losses": 2,
+      "titles": 0,
+      "finals": 1,
+      "semis": 1,
+      "elo": 1513,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 5,
+      "winPct": 0.6,
+      "rank": 5
+    },
+    {
+      "name": "charis",
+      "played": 1,
+      "wins": 2,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 1,
+      "elo": 1512,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 3,
+      "winPct": 0.6666666666666666,
+      "rank": 6
     },
     {
       "name": "Cristiane",
@@ -57,7 +99,7 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 3,
       "winPct": 0.6666666666666666,
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "Eren",
@@ -71,7 +113,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 3,
       "winPct": 0.6666666666666666,
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "jeremy",
@@ -85,7 +127,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 3,
       "winPct": 0.6666666666666666,
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "Mike St. Pierre",
@@ -99,7 +141,21 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 3,
       "winPct": 0.6666666666666666,
-      "rank": 7
+      "rank": 10
+    },
+    {
+      "name": "will w",
+      "played": 1,
+      "wins": 2,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 1,
+      "elo": 1512,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 3,
+      "winPct": 0.6666666666666666,
+      "rank": 11
     },
     {
       "name": "matt s",
@@ -113,7 +169,21 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 5,
       "winPct": 0.6,
-      "rank": 8
+      "rank": 12
+    },
+    {
+      "name": "judson",
+      "played": 1,
+      "wins": 1,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1501,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 2,
+      "winPct": 0.5,
+      "rank": 13
     },
     {
       "name": "mike duffy",
@@ -127,7 +197,21 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 2,
       "winPct": 0.5,
-      "rank": 9
+      "rank": 14
+    },
+    {
+      "name": "daniel",
+      "played": 2,
+      "wins": 2,
+      "losses": 2,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1500,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 4,
+      "winPct": 0.5,
+      "rank": 15
     },
     {
       "name": "Ali Lanier",
@@ -141,7 +225,7 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 2,
       "winPct": 0.5,
-      "rank": 10
+      "rank": 16
     },
     {
       "name": "avi",
@@ -155,21 +239,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 2,
       "winPct": 0.5,
-      "rank": 11
-    },
-    {
-      "name": "daniel",
-      "played": 1,
-      "wins": 1,
-      "losses": 1,
-      "titles": 0,
-      "finals": 0,
-      "semis": 0,
-      "elo": 1500,
-      "lastSeen": "2026-10-22T02:17:13.310Z",
-      "matches": 2,
-      "winPct": 0.5,
-      "rank": 12
+      "rank": 17
     },
     {
       "name": "Jay",
@@ -183,7 +253,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 2,
       "winPct": 0.5,
-      "rank": 13
+      "rank": 18
     },
     {
       "name": "Jeff C",
@@ -197,7 +267,35 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 2,
       "winPct": 0.5,
-      "rank": 14
+      "rank": 19
+    },
+    {
+      "name": "Jeremy G",
+      "played": 1,
+      "wins": 1,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1500,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 2,
+      "winPct": 0.5,
+      "rank": 20
+    },
+    {
+      "name": "mike d",
+      "played": 1,
+      "wins": 1,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1500,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 2,
+      "winPct": 0.5,
+      "rank": 21
     },
     {
       "name": "mel",
@@ -211,7 +309,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 3,
       "winPct": 0.3333333333333333,
-      "rank": 15
+      "rank": 22
     },
     {
       "name": "clay",
@@ -225,7 +323,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 16
+      "rank": 23
     },
     {
       "name": "Cory",
@@ -239,7 +337,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 17
+      "rank": 24
     },
     {
       "name": "Ethan",
@@ -253,7 +351,7 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 18
+      "rank": 25
     },
     {
       "name": "jake",
@@ -267,10 +365,10 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 19
+      "rank": 26
     },
     {
-      "name": "Jen",
+      "name": "keaton",
       "played": 1,
       "wins": 0,
       "losses": 1,
@@ -278,10 +376,10 @@
       "finals": 0,
       "semis": 0,
       "elo": 1488,
-      "lastSeen": "2026-10-22T02:17:13.310Z",
+      "lastSeen": "2026-11-19T02:10:36.714Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 20
+      "rank": 27
     },
     {
       "name": "Luke",
@@ -295,7 +393,7 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 21
+      "rank": 28
     },
     {
       "name": "Mark DeTroia",
@@ -309,7 +407,7 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 22
+      "rank": 29
     },
     {
       "name": "Niko",
@@ -323,7 +421,7 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 23
+      "rank": 30
     },
     {
       "name": "Robin",
@@ -337,7 +435,49 @@
       "lastSeen": "2026-08-27T03:25:15.257Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 24
+      "rank": 31
+    },
+    {
+      "name": "rowan",
+      "played": 1,
+      "wins": 0,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1488,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 1,
+      "winPct": 0,
+      "rank": 32
+    },
+    {
+      "name": "Sandy",
+      "played": 1,
+      "wins": 0,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1488,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 1,
+      "winPct": 0,
+      "rank": 33
+    },
+    {
+      "name": "shannon",
+      "played": 1,
+      "wins": 0,
+      "losses": 1,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1488,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 1,
+      "winPct": 0,
+      "rank": 34
     },
     {
       "name": "stephen",
@@ -351,10 +491,10 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 25
+      "rank": 35
     },
     {
-      "name": "steve w",
+      "name": "steven",
       "played": 1,
       "wins": 0,
       "losses": 1,
@@ -362,13 +502,13 @@
       "finals": 0,
       "semis": 0,
       "elo": 1488,
-      "lastSeen": "2026-08-27T03:25:15.257Z",
+      "lastSeen": "2026-11-19T02:10:36.714Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 26
+      "rank": 36
     },
     {
-      "name": "Weston",
+      "name": "teddy",
       "played": 1,
       "wins": 0,
       "losses": 1,
@@ -376,10 +516,10 @@
       "finals": 0,
       "semis": 0,
       "elo": 1488,
-      "lastSeen": "2026-08-27T03:25:15.257Z",
+      "lastSeen": "2026-11-19T02:10:36.714Z",
       "matches": 1,
       "winPct": 0,
-      "rank": 27
+      "rank": 37
     },
     {
       "name": "James S.",
@@ -393,10 +533,129 @@
       "lastSeen": "2026-10-22T02:17:13.310Z",
       "matches": 2,
       "winPct": 0,
-      "rank": 28
+      "rank": 38
+    },
+    {
+      "name": "steve w",
+      "played": 2,
+      "wins": 0,
+      "losses": 2,
+      "titles": 0,
+      "finals": 0,
+      "semis": 0,
+      "elo": 1476,
+      "lastSeen": "2026-11-19T02:10:36.714Z",
+      "matches": 2,
+      "winPct": 0,
+      "rank": 39
     }
   ],
   "tournaments": [
+    {
+      "id": 1795054236714,
+      "date": "2026-11-19T02:10:36.714Z",
+      "name": "Backgammon Night",
+      "matchLength": 1,
+      "entrants": 16,
+      "champion": "Jen",
+      "runnerUp": "weston",
+      "semifinalists": [
+        "charis",
+        "will w"
+      ],
+      "rounds": [
+        {
+          "round": 0,
+          "winner": "mike d",
+          "loser": "steven",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "charis",
+          "loser": "shannon",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "weston",
+          "loser": "steve w",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "daniel",
+          "loser": "rowan",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "will w",
+          "loser": "keaton",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "Jeremy G",
+          "loser": "teddy",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "Jen",
+          "loser": "Sandy",
+          "score": ""
+        },
+        {
+          "round": 0,
+          "winner": "judson",
+          "loser": "Arra",
+          "score": ""
+        },
+        {
+          "round": 1,
+          "winner": "charis",
+          "loser": "mike d",
+          "score": ""
+        },
+        {
+          "round": 1,
+          "winner": "weston",
+          "loser": "daniel",
+          "score": ""
+        },
+        {
+          "round": 1,
+          "winner": "will w",
+          "loser": "Jeremy G",
+          "score": ""
+        },
+        {
+          "round": 1,
+          "winner": "Jen",
+          "loser": "judson",
+          "score": ""
+        },
+        {
+          "round": 2,
+          "winner": "weston",
+          "loser": "charis",
+          "score": ""
+        },
+        {
+          "round": 2,
+          "winner": "Jen",
+          "loser": "will w",
+          "score": ""
+        },
+        {
+          "round": 3,
+          "winner": "Jen",
+          "loser": "weston",
+          "score": ""
+        }
+      ]
+    },
     {
       "id": 1792635433310,
       "date": "2026-10-22T02:17:13.310Z",
