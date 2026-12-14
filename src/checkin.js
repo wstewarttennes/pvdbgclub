@@ -31,8 +31,9 @@ export function createCheckin({ root, bracketUrl, onJoined }) {
     .then((r) => (r.ok ? r.json() : []))
     .then((names) => {
       members = names;
-      const list = root.querySelector('#checkin-members');
-      if (list) list.replaceChildren(...members.map((n) => Object.assign(document.createElement('option'), { value: n })));
+      // The datalist below exists from the start (the fetch resolves after this
+      // function returns), even before it is attached to the page.
+      datalist.replaceChildren(...members.map((n) => Object.assign(document.createElement('option'), { value: n })));
     })
     .catch(() => {});
 
@@ -51,6 +52,7 @@ export function createCheckin({ root, bracketUrl, onJoined }) {
     required: true,
   });
   input.setAttribute('list', 'checkin-members');
+  input.setAttribute('aria-label', 'Your name');
   const datalist = Object.assign(document.createElement('datalist'), { id: 'checkin-members' });
   const submit = Object.assign(el('button', 'btn btn-primary checkin-submit', 'Check in'), { type: 'submit' });
   const message = el('div', 'checkin-message');
