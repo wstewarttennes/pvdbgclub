@@ -11,10 +11,11 @@ export const NEXT_EVENT = {
   formats: ['1-point tournament', '3-point tournament for advanced players'],
 };
 
-// The tournament app (backgammon/server.js) once it is online. While it is unset
-// the "live tonight" section never appears. Set at build time:
-//   VITE_BRACKET_URL=https://bracket.example npm run build
-export const BRACKET_URL = (import.meta.env.VITE_BRACKET_URL || '').replace(/\/+$/, '');
+// The tournament app (wstewarttennes/pvdbg-tournament), live on the dijondreams box.
+// Powers the "live tonight" check-in + brackets. Override at build time, e.g. for a
+// local copy:  VITE_BRACKET_URL=http://localhost:4100 npm run build
+// (VITE_BRACKET_URL= with nothing after it hides the section.)
+export const BRACKET_URL = (import.meta.env.VITE_BRACKET_URL ?? 'https://bracket.pvdbackgammon.club').replace(/\/+$/, '');
 
 export const LINKS = {
   thirtySixRolls: 'https://thirtysixrolls.com/',
