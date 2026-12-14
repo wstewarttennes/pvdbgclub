@@ -1,3 +1,5 @@
+import { initHome } from './home.js';
+
 // Providence Backgammon Club - Main JavaScript
 
 // Hero Image Carousel
@@ -61,6 +63,7 @@ function initLightbox() {
 document.addEventListener('DOMContentLoaded', () => {
   initHeroCarousel();
   initLightbox();
+  initHome();
 });
 
 // Smooth scroll behavior for navigation links
