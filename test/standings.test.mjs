@@ -58,9 +58,14 @@ test('standings page renders the published club records', async (t) => {
   // Club nights are evening ET; 03:25Z on Aug 27 is the night of Aug 26 in Providence.
   assert.match(dom, /<span class="tournament-date">August 26, 2026<\/span>/);
 
-  // Cristiane and Mike St. Pierre are level on rating and record: same rank, both bronze.
-  for (const name of ['Cristiane', 'Mike St. Pierre']) {
-    assert.match(dom, new RegExp(`<tr class="is-bronze"><td class="col-rank">3</td><td class="col-name">${html(name)}</td>`));
+  // Members level on rating and record share a rank (derived from the data, so a
+  // new club night doesn't break this).
+  const level = (a, b) => a.elo === b.elo && a.wins === b.wins && a.losses === b.losses;
+  const i = club.standings.findIndex((m, j) => j > 0 && level(m, club.standings[j - 1]));
+  assert.ok(i > 0, 'the fixture has at least one tie');
+  const first = club.standings.findIndex((m) => level(m, club.standings[i]));
+  for (const m of club.standings.filter((o) => level(o, club.standings[i]))) {
+    assert.match(dom, new RegExp(`<td class="col-rank">${first + 1}</td><td class="col-name">${html(m.name)}</td>`));
   }
 
   assert.doesNotMatch(dom, /id="error"(?![^>]*hidden)/, 'error message stays hidden');
