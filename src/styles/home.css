@@ -666,9 +666,6 @@ body::before {
     max-width: none;
     margin-left: 0;
   }
-  .hero-split .hero-scroll {
-    display: none;
-  }
 }
 
 /* ---------- self check-in (phones first) ---------- */
