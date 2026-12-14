@@ -1,3 +1,5 @@
+import { initHome } from './home.js';
+
 // Providence Backgammon Club - Main JavaScript
 
 // Hero Image Carousel
@@ -61,13 +63,18 @@ function initLightbox() {
 document.addEventListener('DOMContentLoaded', () => {
   initHeroCarousel();
   initLightbox();
+  initHome();
 });
 
 // Smooth scroll behavior for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
+    // Read the href now, not at load: some links (Full brackets) are pointed at a
+    // real URL later, and those must just navigate.
+    const href = this.getAttribute('href') || '';
+    if (!href.startsWith('#') || href === '#') return;
     e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
+    const target = document.querySelector(href);
     if (target) {
       target.scrollIntoView({
         behavior: 'smooth',

@@ -90,7 +90,11 @@ function renderTournaments(tournaments) {
       summary.append(
         span('tournament-date', fmtDate(event.date)),
         span('tournament-champ', `🏆 ${event.champion ?? '—'}`),
-        span('tournament-meta', `${event.entrants} players · ${event.matchLength}-point matches`)
+        span(
+          'tournament-meta',
+          // Nights with two brackets file one record each, labelled (e.g. "3-point (advanced)").
+          `${event.label ? `${event.label} · ` : ''}${event.entrants} players · ${event.matchLength}-point matches`
+        )
       );
       card.append(summary);
 
