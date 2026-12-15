@@ -638,7 +638,7 @@ body::before {
   justify-content: flex-start;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .hero-split {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto;
@@ -881,5 +881,37 @@ body::before {
   }
   .nav .nav-links a {
     white-space: nowrap;
+  }
+}
+
+/* ---------- half-screen widths (Weston 12/14: hero cut off on the left, nav words wrapping) ---------- */
+.hero-split .hero-content {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.hero-split .hero-actions {
+  flex-wrap: wrap;
+}
+.logo-text,
+.nav-links a {
+  white-space: nowrap;
+}
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: var(--space-md);
+  }
+  .nav-links a {
+    font-size: var(--text-xs);
+  }
+}
+@media (max-width: 900px) {
+  .nav-content {
+    flex-wrap: wrap;
+    row-gap: var(--space-xs);
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    row-gap: var(--space-xs);
   }
 }
