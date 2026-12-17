@@ -98,17 +98,19 @@
     </div>
   </section>
 
-  <!-- Live bracket: only shown while a tournament is running (see src/live.js). -->
+  <!-- Check-in + live bracket: shown on club night, or to anyone who opens #tonight
+       (the sign-up QR). See initLive in src/home.js. -->
   <section id="tonight" class="section tonight" hidden>
     <div class="container">
       <div class="tonight-head">
         <div>
-          <span class="eyebrow"><span class="live-dot"></span>Live Tonight</span>
-          <h2 class="section-title" id="tonight-title">The Brackets</h2>
+          <span class="eyebrow" id="tonight-live" hidden><span class="live-dot"></span>Live Tonight</span>
+          <h2 class="section-title" id="tonight-title">Check In</h2>
         </div>
         <a class="tonight-full" id="tonight-full" href="#" target="_blank" rel="noopener">Full brackets &rarr;</a>
       </div>
       <!-- Self check-in: only while the organizer has check-in open (src/checkin.js). -->
+      <p class="checkin checkin-status" id="checkin-status" role="status" hidden></p>
       <div class="checkin" id="checkin" hidden></div>
       <div class="tonight-grid" id="tonight-grid"></div>
       <p class="tonight-updated" id="tonight-updated"></p>
