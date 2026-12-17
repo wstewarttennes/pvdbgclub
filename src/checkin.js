@@ -12,6 +12,46 @@ function el(tag, className, text) {
   return node;
 }
 
+// What the #tonight section says. `asked` = they opened #tonight (the sign-up QR),
+// so it always answers them; everyone else only sees it on club night.
+export function tonightView({ state, failed, asked }) {
+  if (!state) {
+    const message = failed
+      ? "Couldn't load sign-up. Check your signal; this page keeps trying. Or find the organizer."
+      : 'Loading sign-up…';
+    return { show: asked, live: false, running: false, message };
+  }
+  const tournaments = state.tournaments || [];
+  const running = tournaments.some((t) => t.status === 'running');
+  const live = running || Boolean(state.checkinOpen);
+  const open = state.checkinOpen && tournaments.some((t) => t.status === 'setup');
+  const message = open ? '' : 'Sign-up is closed right now. Already signed up? You’re set. If not, ask the organizer.';
+  return { show: live || asked, live, running, message };
+}
+
+// The section fills in after the page loads, so the browser's own jump to #tonight
+// lands in the wrong place. This repeats the jump as it fills in, and gives up for
+// good the moment the visitor scrolls, taps or types.
+export function createLanding({ win, nav, target }) {
+  let active = false;
+  const stop = () => {
+    active = false;
+  };
+  for (const type of ['wheel', 'touchmove', 'pointerdown', 'keydown']) win.addEventListener(type, stop, { passive: true });
+  return {
+    start() {
+      active = true;
+    },
+    stop,
+    land() {
+      const node = active && target();
+      if (!node) return;
+      const top = node.getBoundingClientRect().top + win.scrollY - nav.offsetHeight - 16;
+      win.scrollTo({ top, behavior: 'instant' });
+    },
+  };
+}
+
 export function createCheckin({ root, bracketUrl, onJoined }) {
   let members = [];
   let chosen = null; // tournament id

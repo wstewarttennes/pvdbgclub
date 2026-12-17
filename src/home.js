@@ -1,7 +1,7 @@
 // The parts of the home page that change: the next-event card, the recent
 // champions strip, and the live bracket while a tournament is running.
 import { NEXT_EVENT, BRACKET_URL } from './club-config.js';
-import { createCheckin } from './checkin.js';
+import { createCheckin, createLanding, tonightView } from './checkin.js';
 
 const TZ = 'America/New_York';
 
@@ -170,35 +170,64 @@ function initLive() {
     onJoined: (state) => render(state),
   });
 
-  // Shown while check-in is open or any bracket is running; hidden otherwise.
-  function render(state) {
-    const tournaments = state.tournaments || [];
-    const running = tournaments.some((t) => t.status === 'running');
-    const live = running || Boolean(state.checkinOpen);
-    section.hidden = !live;
+  const status = document.getElementById('checkin-status');
+  const form = document.getElementById('checkin');
+  const landing = createLanding({
+    win: window,
+    nav: document.querySelector('.nav'),
+    target: () => [status, form].find((node) => !node.hidden),
+  });
+  let loaded = null; // the last state that arrived
+  let asked = false;
+
+  function render(state, failed = false) {
+    loaded = state;
+    const { show, live, running, message } = tonightView({ state, failed, asked });
+    section.hidden = !show;
     if (navLive) navLive.hidden = !live;
-    if (!live) return false;
+    document.getElementById('tonight-live').hidden = !live;
     document.getElementById('tonight-title').textContent = running ? 'The Brackets' : 'Check In';
-    checkin.update(state);
-    if (state.rev !== lastRev) {
-      lastRev = state.rev;
-      document.getElementById('tonight-grid').replaceChildren(...tournaments.map(bracketCard));
+    if (status.textContent !== message) status.textContent = message;
+    status.hidden = !message;
+    if (state) checkin.update(state);
+    const rev = live ? state.rev : null;
+    if (rev !== lastRev) {
+      lastRev = rev;
+      document.getElementById('tonight-grid').replaceChildren(...(live ? state.tournaments.map(bracketCard) : []));
     }
-    return true;
+    landing.land();
+    // Once there is a real answer on a loaded page, nothing moves it any more.
+    if (state && document.readyState === 'complete') landing.stop();
+    return live;
+  }
+
+  // Opening #tonight, including scanning the QR again with the page already open.
+  function open() {
+    if (location.hash !== '#tonight') return;
+    asked = true;
+    landing.start();
+    render(loaded);
   }
 
   async function poll() {
     try {
-      const res = await fetch(`${BRACKET_URL}/api/state`, { cache: 'no-store' });
+      const res = await fetch(`${BRACKET_URL}/api/state`, { cache: 'no-store', signal: AbortSignal.timeout(10000) });
       if (!res.ok) throw new Error(res.statusText);
       const live = render(await res.json());
       document.getElementById('tonight-updated').textContent = live
         ? `Updated ${new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}`
         : '';
     } catch {
-      /* the tournament app is off between club nights: stay hidden */
+      // Off between club nights, or no signal: only people who came to sign up are told.
+      if (!loaded) render(null, true);
     }
   }
+  open();
+  addEventListener('hashchange', open);
+  addEventListener('load', () => {
+    landing.land(); // images above may have pushed it down
+    if (loaded) landing.stop();
+  });
   poll();
   setInterval(poll, 8000);
 }
